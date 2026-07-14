@@ -1,0 +1,9 @@
+# Compiled binary
+most-active-cookie
+most-active-cookie.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
